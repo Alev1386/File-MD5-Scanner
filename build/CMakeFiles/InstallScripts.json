@@ -1,0 +1,13 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/evsti/Desktop/scanner/build/cmake_install.cmake",
+		"C:/Users/evsti/Desktop/scanner/build/lib/cmake_install.cmake",
+		"C:/Users/evsti/Desktop/scanner/build/app/cmake_install.cmake",
+		"C:/Users/evsti/Desktop/scanner/build/tests/cmake_install.cmake",
+		"C:/Users/evsti/Desktop/scanner/build/_deps/googletest-build/cmake_install.cmake",
+		"C:/Users/evsti/Desktop/scanner/build/_deps/googletest-build/googlemock/cmake_install.cmake",
+		"C:/Users/evsti/Desktop/scanner/build/_deps/googletest-build/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

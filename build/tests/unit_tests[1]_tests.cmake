@@ -1,0 +1,7 @@
+add_test([=[Scanner.SmallFolder]=]  C:/Users/evsti/Desktop/scanner/build/tests/unit_tests.exe [==[--gtest_filter=Scanner.SmallFolder]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[Scanner.SmallFolder]=]  PROPERTIES WORKING_DIRECTORY C:/Users/evsti/Desktop/scanner/build/tests SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[MD5.FileHash]=]  C:/Users/evsti/Desktop/scanner/build/tests/unit_tests.exe [==[--gtest_filter=MD5.FileHash]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[MD5.FileHash]=]  PROPERTIES WORKING_DIRECTORY C:/Users/evsti/Desktop/scanner/build/tests SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[CsvDB.LoadAndFind]=]  C:/Users/evsti/Desktop/scanner/build/tests/unit_tests.exe [==[--gtest_filter=CsvDB.LoadAndFind]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[CsvDB.LoadAndFind]=]  PROPERTIES WORKING_DIRECTORY C:/Users/evsti/Desktop/scanner/build/tests SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  unit_tests_TESTS Scanner.SmallFolder MD5.FileHash CsvDB.LoadAndFind)

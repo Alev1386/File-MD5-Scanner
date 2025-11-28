@@ -1,0 +1,92 @@
+[
+{
+  "directory": "C:/Users/evsti/Desktop/scanner/build/lib",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/scanner_core.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\scanner_core.dir\\src\\CsvDB.cpp.obj -c C:\\Users\\evsti\\Desktop\\scanner\\lib\\src\\CsvDB.cpp",
+  "file": "C:/Users/evsti/Desktop/scanner/lib/src/CsvDB.cpp",
+  "output": "lib/CMakeFiles/scanner_core.dir/src/CsvDB.cpp.obj"
+},
+{
+  "directory": "C:/Users/evsti/Desktop/scanner/build/lib",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/scanner_core.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\scanner_core.dir\\src\\FileHasher.cpp.obj -c C:\\Users\\evsti\\Desktop\\scanner\\lib\\src\\FileHasher.cpp",
+  "file": "C:/Users/evsti/Desktop/scanner/lib/src/FileHasher.cpp",
+  "output": "lib/CMakeFiles/scanner_core.dir/src/FileHasher.cpp.obj"
+},
+{
+  "directory": "C:/Users/evsti/Desktop/scanner/build/lib",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/scanner_core.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\scanner_core.dir\\src\\Logger.cpp.obj -c C:\\Users\\evsti\\Desktop\\scanner\\lib\\src\\Logger.cpp",
+  "file": "C:/Users/evsti/Desktop/scanner/lib/src/Logger.cpp",
+  "output": "lib/CMakeFiles/scanner_core.dir/src/Logger.cpp.obj"
+},
+{
+  "directory": "C:/Users/evsti/Desktop/scanner/build/lib",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/scanner_core.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\scanner_core.dir\\src\\ThreadPool.cpp.obj -c C:\\Users\\evsti\\Desktop\\scanner\\lib\\src\\ThreadPool.cpp",
+  "file": "C:/Users/evsti/Desktop/scanner/lib/src/ThreadPool.cpp",
+  "output": "lib/CMakeFiles/scanner_core.dir/src/ThreadPool.cpp.obj"
+},
+{
+  "directory": "C:/Users/evsti/Desktop/scanner/build/lib",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/scanner_core.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\scanner_core.dir\\src\\Scanner.cpp.obj -c C:\\Users\\evsti\\Desktop\\scanner\\lib\\src\\Scanner.cpp",
+  "file": "C:/Users/evsti/Desktop/scanner/lib/src/Scanner.cpp",
+  "output": "lib/CMakeFiles/scanner_core.dir/src/Scanner.cpp.obj"
+},
+{
+  "directory": "C:/Users/evsti/Desktop/scanner/build/lib",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/scanner_core.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\scanner_core.dir\\__\\third_party\\md5\\md5.cpp.obj -c C:\\Users\\evsti\\Desktop\\scanner\\third_party\\md5\\md5.cpp",
+  "file": "C:/Users/evsti/Desktop/scanner/third_party/md5/md5.cpp",
+  "output": "lib/CMakeFiles/scanner_core.dir/__/third_party/md5/md5.cpp.obj"
+},
+{
+  "directory": "C:/Users/evsti/Desktop/scanner/build/lib",
+  "command": "C:\\mingw64\\bin\\g++.exe -DSCANNER_EXPORTS -Dscanner_lib_EXPORTS @CMakeFiles/scanner_lib.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\scanner_lib.dir\\src\\scanner_api.cpp.obj -c C:\\Users\\evsti\\Desktop\\scanner\\lib\\src\\scanner_api.cpp",
+  "file": "C:/Users/evsti/Desktop/scanner/lib/src/scanner_api.cpp",
+  "output": "lib/CMakeFiles/scanner_lib.dir/src/scanner_api.cpp.obj"
+},
+{
+  "directory": "C:/Users/evsti/Desktop/scanner/build/app",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/scanner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\scanner.dir\\main.cpp.obj -c C:\\Users\\evsti\\Desktop\\scanner\\app\\main.cpp",
+  "file": "C:/Users/evsti/Desktop/scanner/app/main.cpp",
+  "output": "app/CMakeFiles/scanner.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/evsti/Desktop/scanner/build/tests",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/unit_tests.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\unit_tests.dir\\test_csv.cpp.obj -c C:\\Users\\evsti\\Desktop\\scanner\\tests\\test_csv.cpp",
+  "file": "C:/Users/evsti/Desktop/scanner/tests/test_csv.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/test_csv.cpp.obj"
+},
+{
+  "directory": "C:/Users/evsti/Desktop/scanner/build/tests",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/unit_tests.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\unit_tests.dir\\test_md5.cpp.obj -c C:\\Users\\evsti\\Desktop\\scanner\\tests\\test_md5.cpp",
+  "file": "C:/Users/evsti/Desktop/scanner/tests/test_md5.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/test_md5.cpp.obj"
+},
+{
+  "directory": "C:/Users/evsti/Desktop/scanner/build/tests",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/unit_tests.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\unit_tests.dir\\test_scanner.cpp.obj -c C:\\Users\\evsti\\Desktop\\scanner\\tests\\test_scanner.cpp",
+  "file": "C:/Users/evsti/Desktop/scanner/tests/test_scanner.cpp",
+  "output": "tests/CMakeFiles/unit_tests.dir/test_scanner.cpp.obj"
+},
+{
+  "directory": "C:/Users/evsti/Desktop/scanner/build/_deps/googletest-build/googlemock",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/gmock.dir/includes_CXX.rsp -O3 -DNDEBUG -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj -c C:\\Users\\evsti\\Desktop\\scanner\\build\\_deps\\googletest-src\\googlemock\\src\\gmock-all.cc",
+  "file": "C:/Users/evsti/Desktop/scanner/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj"
+},
+{
+  "directory": "C:/Users/evsti/Desktop/scanner/build/_deps/googletest-build/googlemock",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/gmock_main.dir/includes_CXX.rsp -O3 -DNDEBUG -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj -c C:\\Users\\evsti\\Desktop\\scanner\\build\\_deps\\googletest-src\\googlemock\\src\\gmock_main.cc",
+  "file": "C:/Users/evsti/Desktop/scanner/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj"
+},
+{
+  "directory": "C:/Users/evsti/Desktop/scanner/build/_deps/googletest-build/googletest",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/gtest.dir/includes_CXX.rsp -O3 -DNDEBUG -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj -c C:\\Users\\evsti\\Desktop\\scanner\\build\\_deps\\googletest-src\\googletest\\src\\gtest-all.cc",
+  "file": "C:/Users/evsti/Desktop/scanner/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj"
+},
+{
+  "directory": "C:/Users/evsti/Desktop/scanner/build/_deps/googletest-build/googletest",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/gtest_main.dir/includes_CXX.rsp -O3 -DNDEBUG -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj -c C:\\Users\\evsti\\Desktop\\scanner\\build\\_deps\\googletest-src\\googletest\\src\\gtest_main.cc",
+  "file": "C:/Users/evsti/Desktop/scanner/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj"
+}
+]

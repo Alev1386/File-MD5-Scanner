@@ -1,0 +1,1 @@
+-IC:/Users/evsti/Desktop/scanner/lib/include -IC:/Users/evsti/Desktop/scanner/third_party/md5 -isystem "C:/Users/evsti/Desktop/scanner/build/_deps/googletest-src/googletest/include" -isystem "C:/Users/evsti/Desktop/scanner/build/_deps/googletest-src/googletest"
